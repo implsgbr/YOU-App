@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0D0D0D;
+  color: #ffffff;
+  font-family: 'Inter', system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1A1A1A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F5C518;
+}
+
+.gradient-yellow-pink {
+  background: linear-gradient(135deg, #F5C518 0%, #FF2D78 100%);
+}
+
+.gradient-blue-pink {
+  background: linear-gradient(135deg, #2D6EFF 0%, #FF2D78 100%);
+}
+
+.gradient-black-gray {
+  background: linear-gradient(180deg, #0D0D0D 0%, #1A1A1A 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #F5C518 0%, #FF2D78 60%, #2D6EFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card {
+  @apply bg-you-darkgray border border-you-gray rounded-2xl p-6;
+}
+
+.card-hover {
+  @apply card transition-all duration-200 hover:border-you-yellow/40 hover:shadow-lg hover:shadow-you-yellow/5;
+}
+
+.btn-primary {
+  @apply bg-you-yellow text-you-black font-bold px-6 py-3 rounded-xl hover:bg-you-yellow2 transition-all duration-200 active:scale-95;
+}
+
+.btn-secondary {
+  @apply border border-you-gray text-white font-medium px-6 py-3 rounded-xl hover:border-you-yellow/60 hover:bg-you-gray/50 transition-all duration-200 active:scale-95;
+}
+
+.btn-pink {
+  @apply bg-you-pink text-white font-bold px-6 py-3 rounded-xl hover:bg-you-pink2 transition-all duration-200 active:scale-95;
+}
+
+.input {
+  @apply bg-you-gray border border-you-gray/80 text-white placeholder-gray-500 rounded-xl px-4 py-3 w-full focus:outline-none focus:border-you-yellow/60 focus:ring-1 focus:ring-you-yellow/30 transition-all duration-200;
+}
+
+.streak-fire {
+  filter: drop-shadow(0 0 6px #F5C518);
+}
